@@ -1,5 +1,5 @@
-{
-  "version": 47,
-  "file": "ElektroLearn_V2_v47.html",
-  "sha256": "6df0ba78c493e2ae91493866220130dfd3d1949583a8f51fcd930a231a6a66d7"
-}
+@{
+    version = 50
+    file = "ElektroLearn_V2_v50.html"
+    sha256 = (Get-FileHash ".\ElektroLearn_V2_v50.html" -Algorithm SHA256).Hash.ToLower()
+} | ConvertTo-Json
