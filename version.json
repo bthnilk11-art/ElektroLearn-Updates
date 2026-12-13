@@ -1,5 +1,11 @@
-{
-    "sha256":  "c83c2f152257aefbe16c08520ca578dd206e8c86ae92a734778a677cbc06f84a",
-    "version":  51,
-    "file":  "ElektroLearn_V2_v51.html"
-}
+$url = "https://raw.githubusercontent.com/bthnilk11-art/ElektroLearn-Updates/main/ElektroLearn_V2_v52.html"
+
+Invoke-WebRequest -Uri $url -OutFile "$env:TEMP\v52.html" -ErrorAction Stop
+
+$hash = (Get-FileHash "$env:TEMP\v52.html" -Algorithm SHA256).Hash.ToLower()
+
+@{
+    version = 52
+    file = "ElektroLearn_V2_v52.html"
+    sha256 = $hash
+} | ConvertTo-Json
